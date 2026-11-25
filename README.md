@@ -1,5 +1,5 @@
 # Lenovo TB-X606V Dump Device
-A quick guide on to rooting your Lenovo Android Tablet for **`TB-X606V`** model using Magisk 🐣
+A quick guide on to rooting your Lenovo Android Tablet for **`TB-X606V`** model using Magisk 
 
 > `Device warranty is void.` <br>
  `I'm not responsible for your device bricked. .` <br>
@@ -83,6 +83,6 @@ Installation Guide
 > fastboot reboot
 ```
 
-After the reboot, and you'll see your device is rooted 😊
+After the reboot, and you'll see your device is rooted
 > `Just be careful cause rooted device are even more riskier to maintain.`
 
