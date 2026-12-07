@@ -1,7 +1,7 @@
-#!/bin/bash
+#!/bin/sh
 
 ### Make sure you keep stuff ready before running this script
-
+echo "TB-X606V Installation script..."
 ### Also edit the field that are required                    
 
 # Reboot the device to fastboot mode
